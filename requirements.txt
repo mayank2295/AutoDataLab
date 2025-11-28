@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+ydata-profiling
+plotly
+jinja2
+celery
+redis
+sqlalchemy
+psycopg2-binary
+shap
+flaml   # optional for AutoML
+great-expectations
+weasyprint  # optional for PDF generation
+python-multipart  # for file uploads with FastAPI
+pydantic-settings
+minio
+google-genai  # Gemini AI SDK
