@@ -25,11 +25,7 @@ This will install the `google-genai` package along with scikit-learn for ML oper
 
 ### 2. API Key (Already Configured)
 
-The Gemini API key is already configured in `backend/app/llm_client.py`:
 
-```python
-GEMINI_API_KEY = "AIzaSyDUrDTxPSTN8QZaeu0m1afauTN3pfs8L2I"
-```
 
 For production, move this to environment variables:
 
